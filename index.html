@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div id="main" class="w-full h-screen flex items-center justify-center overflow-hidden">
+        <div id="functionality" class="border-2 border-black w-[90%] md:w-[300px] bg-[#777] p-5 rounded">
+            <div class="bg-zinc-200 h-15 mb-5 rounded flex justify-end items-center pr-2 font-medium text-3xl"><span id="text"></span></div>
+            <div class="upper_keys flex justify-between mb-3" >
+                <button class="text-white font-medium px-5 py-2 bg-[#800808] w-[60%] cursor-pointer rounded-lg">Delete</button>
+                <button class="text-white font-medium px-5 py-2 bg-[#007848] cursor-pointer rounded-lg">Clear</button>
+            </div>
+            <div class="operation_keys flex justify-between">
+                <div class="left_operation_keys w-[200px]">
+                    <button id="btn1" class="number text-white cursor-pointer font-medium px-5 py-2 bg-[#222] rounded-lg">1</button>
+                    <button id="btn2" class="number text-white cursor-pointer font-medium px-5 py-2 bg-[#222] rounded-lg">2</button>
+                    <button id="btn3" class="number text-white cursor-pointer font-medium px-5 py-2 bg-[#222] rounded-lg mb-3 ">3</button>
+                    <button id="btn4" class="number text-white cursor-pointer font-medium px-5 py-2 bg-[#222] rounded-lg">4</button>
+                    <button id="btn5" class="number text-white cursor-pointer font-medium px-5 py-2 bg-[#222] rounded-lg">5</button>
+                    <button id="btn6" class="number text-white cursor-pointer font-medium px-5 py-2 bg-[#222] rounded-lg mb-3">6</button>
+                    <button id="btn7" class="number text-white cursor-pointer font-medium px-5 py-2 bg-[#222] rounded-lg">7</button>
+                    <button id="btn8" class="number text-white cursor-pointer font-medium px-5 py-2 bg-[#222] rounded-lg">8</button>
+                    <button id="btn9" class="number text-white cursor-pointer font-medium px-5 py-2 bg-[#222] rounded-lg mb-3">9</button>
+                    <button id="btn0" class="number text-white cursor-pointer font-medium px-5 py-2 bg-[#222] rounded-lg">0</button>
+                    <button id="dot" class="number text-white cursor-pointer font-bold px-5 py-2 bg-[#222] rounded-lg w-[100px]">•</button>
+                </div>
+
+                <div class="right_operation_keys flex flex-col gap-2">
+                    <button id="plus" class="text-white cursor-pointer font-medium px-5 py-2 bg-[#222] rounded-lg text-[18px]">+</button>
+                    <button id="sub" class="text-white cursor-pointer font-medium px-5 py-2 bg-[#222] rounded-lg text-[18px]">-</button>
+                    <button id="mul" class="text-white cursor-pointer font-medium px-5 py-2 bg-[#222] rounded-lg text-[18px]">*</button>
+                    <button id="dvd" class="text-white cursor-pointer font-medium px-5 py-2 bg-[#222] rounded-lg text-[18px]">/</button>
+                </div>
+                </div>
+                <div class="w-full flex justify-center mt-3">
+                    <button class="text-[#222] font-bold cursor-pointer px-5 py-2 bg-[#fff] rounded-lg w-full text-xl text-center">=</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
